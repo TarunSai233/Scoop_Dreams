@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ice Cream Page</title>
+    <style>
+        /* General Styles */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fdf3e1;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        h1 {
+            text-align: center;
+            color: #ff69b4;
+            font-size: 3rem;
+            margin-top: 20px;
+        }
+
+        h2 {
+            text-align: center;
+            font-style: italic;
+            color: #ff7f50;
+        }
+
+        p {
+            max-width: 800px;
+            margin: 20px auto;
+            font-size: 1.1rem;
+            text-align: justify;
+        }
+
+        /* Centered Image */
+        img {
+            display: block;
+            margin: 20px auto;
+            border-radius: 10px;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        /* List Styling */
+        ul, ol {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 0;
+            list-style-position: inside;
+        }
+
+        li {
+            font-size: 1.2rem;
+            color: #444;
+        }
+
+        /* Video Styling */
+        video {
+            display: block;
+            margin: 20px auto;
+            border: 2px solid #ff69b4;
+            border-radius: 5px;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Table Styling */
+        table {
+            width: 80%;
+            margin: 20px auto;
+            border-collapse: collapse;
+            text-align: center;
+            background-color: #fff;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        th, td {
+            padding: 10px;
+            border: 1px solid #ccc;
+            font-size: 1rem;
+        }
+
+        th {
+            background-color: #ff69b4;
+            color: #fff;
+        }
+
+        /* Form Styling */
+        form {
+            max-width: 500px;
+            margin: 20px auto;
+            padding: 20px;
+            background: #fffae6;
+            border-radius: 10px;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #ff69b4;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #ff1493;
+        }
+
+        /* Footer Style */
+        footer {
+            text-align: center;
+            margin: 20px 0;
+            font-size: 0.9rem;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <h1>
+        <marquee behavior="alternate"><b>ICE CREAM WORLD</b></marquee>
+    </h1>
+    <img src="ice-cream.jpeg" alt="Ice Cream Logo" height="200">
+    <div>
+        <h2>"I’ve got the inside scoop on the best ice cream flavors."</h2>
+        <p>
+            Ice cream is a frozen dessert typically made from milk or cream that has been flavoured with a sweetener, either sugar or an alternative, and a spice, such as cocoa or vanilla, or with fruit, such as strawberries or peaches. Food colouring is sometimes added in addition to stabilizers.
+            From the gelaterias of Italy to the kulfi stalls of India, ice cream is not just a dessert but also a cultural experience. Each region has its own take on this frozen delight.
+            Whether you enjoy it in a cone, a cup, or as part of a sundae, ice cream never fails to bring a smile to our faces. So, grab a scoop of your favorite flavor and savor the joy it brings!
+        </p>
+    </div>
+    <ul>
+        <li>Types of ice creams:</li>
+        <ol>
+            <li>Vanilla</li>
+            <li>Strawberry</li>
+            <li>Butterscotch</li>
+            <li>Cotton candy</li>
+        </ol>
+    </ul>
+    <b>PRICES</b>
+    <table>
+        <tr>
+            <th>Flavours</th>
+            <th>Prices</th>
+        </tr>
+        <tr>
+            <td>Vanilla</td>
+            <td>149</td>
+        </tr>
+        <tr>
+            <td>Strawberry</td>
+            <td>149</td>
+        </tr>
+        <tr>
+            <td>Butterscotch</td>
+            <td>159</td>
+        </tr>
+        <tr>
+            <td>Cotton candy</td>
+            <td>199</td>
+        </tr>
+    </table>
+    <br>
+    <b>DELIVERY FORM</b>
+    <form>
+        Name: <input type="text" name="name" placeholder="Enter Name"><br>
+        Email: <input type="email" name="email" placeholder="Enter Email"><br>
+        Phone Number: <input type="tel" name="phone" placeholder="Enter Phone Number"><br>
+        Flavour: <input type="text" name="flavor" placeholder="Enter Flavour"><br>
+        Address: <input type="text" name="address" placeholder="Enter Address"><br>
+        <button type="button" onclick="alert('Submitted')">Submit</button>
+    </form>
+    <footer>
+        &copy; 2024 Ice Cream World. All rights reserved.
+    </footer>
+</body>
+</html>
